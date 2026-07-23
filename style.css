@@ -201,6 +201,11 @@ header {
 
 }
 
+.hero p span {
+    font-size: 30px;
+    font-weight: bold;
+}
+
 .hero-buttons {
 
     display: flex;
@@ -813,7 +818,7 @@ footer {
 
     cursor: pointer;
 
-    display: none;
+    display: block;
 
     font-size: 24px;
 
@@ -852,6 +857,9 @@ footer {
 /* RESPONSIVE MOBILE MENU */
 
 @media(max-width:768px) {
+    .navbar {
+        justify-content: space-between;
+    }
 
     .nav-links {
 

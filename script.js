@@ -50,15 +50,15 @@ revealOnScroll();
 
 const form = document.getElementById("contactForm");
 
-form.addEventListener("submit", function(e){
+// form.addEventListener("submit", function(e){
 
-    e.preventDefault();
+//     e.preventDefault();
 
-    alert("Thank you! We'll contact you soon.");
+//     alert("Thank you! We'll contact you soon.");
 
-    form.reset();
+//     form.reset();
 
-});
+// });
 
 // Top 
 
